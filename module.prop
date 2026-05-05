@@ -1,0 +1,6 @@
+id=tether_subnet_patch
+name=Tether Subnet Patch (Universal)
+version=v2.0
+versionCode=200
+author=caipira113
+description=Patches PrivateAddressCoordinator to fix USB tethering subnet to 10.0.11.1/24. Universal: patches device JAR at install time. Auto-repatches after OTA.
